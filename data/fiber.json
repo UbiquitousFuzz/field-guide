@@ -1,0 +1,314 @@
+{
+  "brand": {
+    "name": "Valley Fiber",
+    "shortName": "Valley Fiber",
+    "technology": "fiber",
+    "tagline": "Fast. Local. Dependable.",
+    "logo": "assets/logos/valley-fiber.svg",
+    "primaryColor": "#0057A8",
+    "primaryDark": "#003F80",
+    "primaryLight": "#D6E8FF",
+    "accentColor": "#00AADC",
+    "textOnPrimary": "#ffffff"
+  },
+
+  "nav": [
+    { "id": "overview",  "label": "Overview",     "icon": "home"    },
+    { "id": "internet",  "label": "Internet",     "icon": "wifi"    },
+    { "id": "tv-phone",  "label": "TV & Phone",   "icon": "tv"      },
+    { "id": "install",   "label": "Installation", "icon": "tool"    },
+    { "id": "compare",   "label": "Compare",      "icon": "compare" },
+    { "id": "faq",       "label": "FAQ",          "icon": "help"    }
+  ],
+
+  "pages": {
+
+    "overview": {
+      "eyebrow": "Welcome to Valley Fiber",
+      "headline": "The internet your home deserves.",
+      "subheadline": "Pure fiber-optic internet. Built for Manitoba. Backed by local people who actually care.",
+      "pillars": [
+        {
+          "icon": "location",
+          "label": "Truly Local",
+          "description": "Our team lives and works in your community. When you call, a local person answers."
+        },
+        {
+          "icon": "bolt",
+          "label": "Pure Fiber",
+          "description": "Underground fiber-optic cables mean no weather delays, no slowdowns — ever."
+        },
+        {
+          "icon": "arrows",
+          "label": "Symmetrical Speeds",
+          "description": "Upload as fast as you download. Perfect for video calls, backups, and remote work."
+        },
+        {
+          "icon": "infinite",
+          "label": "No Data Caps",
+          "description": "Stream, work, and game without watching a meter. Unlimited data on every plan."
+        }
+      ]
+    },
+
+    "internet": {
+      "eyebrow": "Fiber Internet",
+      "title": "Choose Your Speed",
+      "subtitle": "All plans include unlimited data, symmetrical upload speeds, and professional installation at no extra charge.",
+      "plans": [
+        {
+          "name": "Essential",
+          "speed": "250 Mbps",
+          "description": "Perfect for households of 1–3 people. Streaming, browsing, and video calls with ease.",
+          "features": [
+            { "label": "250 Mbps Download" },
+            { "label": "250 Mbps Upload" },
+            { "label": "Unlimited Data" },
+            {
+              "label": "eero Wi-Fi Included",
+              "detail": "Every Valley Fiber plan includes a professional-grade eero router. No rental fees, no surprises — just fast, reliable Wi-Fi from day one."
+            }
+          ]
+        },
+        {
+          "name": "Plus",
+          "speed": "500 Mbps",
+          "description": "Great for busy households of 3–5 people. Multiple streams, gaming, and remote work simultaneously.",
+          "features": [
+            { "label": "500 Mbps Download" },
+            { "label": "500 Mbps Upload" },
+            { "label": "Unlimited Data" },
+            { "label": "eero Wi-Fi Included" },
+            {
+              "label": "Priority Support",
+              "detail": "Plus and Pro subscribers get front-of-queue access when contacting our local support team — less wait, faster answers."
+            }
+          ]
+        },
+        {
+          "name": "Pro",
+          "speed": "1 Gbps",
+          "description": "For power users and home offices. The fastest residential fiber available in Manitoba.",
+          "features": [
+            { "label": "1 Gbps Download" },
+            { "label": "1 Gbps Upload" },
+            { "label": "Unlimited Data" },
+            {
+              "label": "eero Pro 6E Included",
+              "detail": "Pro plans include the eero Pro 6E — our most capable router. Covers larger homes, handles dozens of simultaneous devices, and supports Wi-Fi 6E for the fastest wireless speeds."
+            },
+            { "label": "Priority Support" }
+          ]
+        }
+      ],
+      "wifiSection": {
+        "title": "Whole-Home Wi-Fi by eero",
+        "description": "Every Valley Fiber plan includes a professional-grade eero router at no extra charge. eero blankets your home in fast, reliable Wi-Fi so every room performs.",
+        "features": [
+          {
+            "label": "eero Secure",
+            "detail": "Built-in protection against malware, phishing, and unsafe content. Keeps your family safe across every device on your network — without slowing your speeds."
+          },
+          {
+            "label": "WPA3 Encryption",
+            "detail": "The latest Wi-Fi security standard. Every device on your network is protected by the strongest available encryption — automatically."
+          },
+          {
+            "label": "Auto-Updates",
+            "detail": "eero updates itself silently in the background. You always have the latest security patches and performance improvements without touching a thing."
+          },
+          {
+            "label": "App Control",
+            "detail": "Manage your network from your phone. See connected devices, set parental controls, pause internet for specific devices, and run speed tests — all from the eero app."
+          },
+          {
+            "label": "Mesh-Ready",
+            "detail": "Add eero extenders anywhere for seamless, single-network Wi-Fi coverage in every room, basement, garage, and outbuilding."
+          }
+        ]
+      }
+    },
+
+    "tv-phone": {
+      "tv": {
+        "title": "Valley Fiber TV",
+        "subtitle": "Crystal-clear 4K TV, delivered over your fiber connection.",
+        "body": "Valley Fiber TV gives you the channels you love — in stunning 4K where available — all delivered through your existing fiber internet connection. No satellite dish on the roof, no signal lost in a blizzard.",
+        "features": [
+          {
+            "label": "4K Ultra HD",
+            "detail": "Select channels and on-demand content stream in 4K — four times the resolution of standard HD. You'll notice the difference immediately."
+          },
+          {
+            "label": "Local Channels Included",
+            "detail": "All major Manitoba local channels are included in every TV package. Stay connected to your community without a separate antenna."
+          },
+          {
+            "label": "Cloud PVR",
+            "detail": "Record your favourite shows to the cloud and watch them anytime, on any device. No physical PVR box required — your recordings live in the cloud."
+          },
+          {
+            "label": "No Satellite Dish",
+            "detail": "TV is delivered over your Valley Fiber internet connection. No dish on your roof means no signal degraded by heavy snow or ice — a big deal in Manitoba."
+          }
+        ]
+      },
+      "phone": {
+        "title": "Home Phone",
+        "body": "Keep a reliable home phone line for as long as you need it. Valley Fiber Home Phone runs over your fiber connection and includes unlimited calling across North America.",
+        "features": [
+          {
+            "label": "Unlimited NA Calling",
+            "detail": "Call anywhere in Canada or the United States without worrying about minutes or long-distance charges. International calling available at low per-minute rates."
+          },
+          { "label": "Voicemail Included" },
+          { "label": "Call Display" },
+          {
+            "label": "Enhanced 911",
+            "detail": "Valley Fiber Home Phone is registered with E911 — your address is automatically sent to emergency services when you call 911, even if you can't speak."
+          }
+        ]
+      }
+    },
+
+    "install": {
+      "eyebrow": "Getting Connected",
+      "title": "Our Installation Process",
+      "subtitle": "We handle everything. Most installs are complete and fully working in under two hours.",
+      "steps": [
+        {
+          "title": "Schedule Your Install",
+          "description": "Choose a date and two-hour arrival window that works for your schedule. Our local dispatch team will confirm your appointment by phone or email."
+        },
+        {
+          "title": "Our Technician Arrives",
+          "description": "A Valley Fiber technician comes to your home. They're local, fully trained, and bring every piece of equipment needed — nothing is left for you to figure out."
+        },
+        {
+          "title": "Fiber Connected to Your Home",
+          "description": "We run fiber from the nearest junction point to a small connection box (ONT) on the outside of your home. The cable is buried or routed neatly — no unsightly wires. This typically takes 45–90 minutes."
+        },
+        {
+          "title": "eero Router Set Up Inside",
+          "description": "The technician places your eero router in the optimal location inside your home for best whole-home coverage, then connects it to the fiber line."
+        },
+        {
+          "title": "Speed Test & You're Live",
+          "description": "We run a speed test to confirm everything is performing perfectly, then walk you through the eero app so you're comfortable managing your network."
+        }
+      ],
+      "notes": "No equipment purchase required — all hardware is included with your plan. Professional installation is included at no extra charge. If you're in a new build or a remote area, a brief site survey may be needed first — your sales representative can confirm."
+    },
+
+    "compare": {
+      "eyebrow": "See the Difference",
+      "title": "How Valley Fiber Compares",
+      "subtitle": "We've laid out the key differences category by category so you can make an informed decision.",
+      "comparisons": [
+        {
+          "title": "Valley Fiber vs. Starlink",
+          "subtitle": "Does Valley Fiber or Starlink perform better for rural Manitobans? Here's how they stack up.",
+          "ourName": "Valley Fiber",
+          "theirName": "Starlink",
+          "rows": [
+            {
+              "feature": "Core Technology",
+              "us": "Dedicated underground fiber-optic cable direct to your home (FTTH)",
+              "them": "Low Earth Orbit (LEO) satellite — signal travels 550+ km to space and back"
+            },
+            {
+              "feature": "Typical Latency",
+              "us": "10–30 ms — gaming and video-call ready",
+              "them": "25–60 ms — usable, but higher than fiber and varies with satellite load"
+            },
+            {
+              "feature": "Upload Speeds",
+              "us": "Symmetrical — upload = download on every plan",
+              "them": "10–40 Mbps upload — significantly slower than download"
+            },
+            {
+              "feature": "Weather Reliability",
+              "us": "✔ Immune — underground cables are completely unaffected by Manitoba winters",
+              "them": "⚠ Built-in dish heating helps with light snow, but heavy blizzards and ice storms can degrade or cut signal"
+            },
+            {
+              "feature": "Congestion & Consistency",
+              "us": "Dedicated connection — you don't share bandwidth with neighbours",
+              "them": "⚠ Shared satellite capacity — speeds can drop noticeably during peak evening hours"
+            },
+            {
+              "feature": "Setup & Equipment Cost",
+              "us": "No equipment purchase — professional installation included at no charge",
+              "them": "⚠ Hardware kit required (~$759 CAD to purchase, or rental available); self-install only"
+            },
+            {
+              "feature": "Customer Support",
+              "us": "Local Manitoba technicians and support staff who know your community",
+              "them": "App and online support only — no phone line, no local technicians"
+            },
+            {
+              "feature": "Line-of-Sight Required",
+              "us": "No — buried cable delivers signal directly underground to your home",
+              "them": "✘ Yes — trees, hills, or buildings blocking the sky reduce or prevent service"
+            },
+            {
+              "feature": "Additional Services",
+              "us": "4K TV and Home Phone available over the same connection",
+              "them": "Internet only"
+            }
+          ]
+        }
+      ]
+    },
+
+    "faq": {
+      "eyebrow": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "categories": [
+        {
+          "label": "Getting Started",
+          "items": [
+            {
+              "question": "How do I know if fiber is available at my address?",
+              "answer": "Your Valley Fiber sales representative can confirm availability at your exact address right now. You can also check the coverage map at valleyfiber.ca or call our local office."
+            },
+            {
+              "question": "How long does installation take?",
+              "answer": "Most residential installations are completed in under two hours. A technician runs fiber to your home and sets up your eero router — you'll be online and tested before they leave."
+            },
+            {
+              "question": "Is there a long-term contract?",
+              "answer": "No. Valley Fiber operates on a month-to-month basis. There are no long-term contracts required. Stay because you love the service, not because you're locked in."
+            },
+            {
+              "question": "What equipment do I need to purchase?",
+              "answer": "Nothing. All required hardware — including your eero router — is included with your plan. Professional installation is also included at no extra charge."
+            }
+          ]
+        },
+        {
+          "label": "Technical",
+          "items": [
+            {
+              "question": "What is fiber-optic internet?",
+              "answer": "Fiber uses pulses of light through ultra-thin glass cables to transmit data — instead of copper wire or radio signals. The result is dramatically faster speeds, lower latency, and a connection that is unaffected by distance from the exchange or the number of neighbours online at the same time."
+            },
+            {
+              "question": "What does symmetrical speed mean?",
+              "answer": "Symmetrical means your upload speed equals your download speed. Most internet connections upload far slower than they download — which causes problems for video calls, remote work, cloud backups, and online gaming. With Valley Fiber, both directions are equally fast on every plan."
+            },
+            {
+              "question": "Does weather affect fiber internet?",
+              "answer": "No. Valley Fiber's cables are buried underground, so rain, snow, ice storms, and Manitoba winters have absolutely no impact on your connection speed or reliability. This is one of the most significant advantages fiber has over satellite and fixed wireless alternatives."
+            },
+            {
+              "question": "Can I keep my current email address or phone number?",
+              "answer": "Yes. You can port (transfer) your existing home phone number to Valley Fiber Home Phone at no charge. Your email address is independent of your internet provider — you can keep it regardless."
+            }
+          ]
+        }
+      ]
+    }
+
+  }
+}

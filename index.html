@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0f172a">
+  <title>Sales Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <style>
+    body {
+      background: #0f172a;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font);
+      padding: 1.5rem;
+    }
+
+    .selector-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .selector-header h1 {
+      color: #fff;
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .selector-header p {
+      color: #94a3b8;
+      font-size: 1rem;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      width: 100%;
+      max-width: 680px;
+    }
+
+    .tech-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      cursor: pointer;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .tech-card:hover,
+    .tech-card:active {
+      transform: translateY(-3px);
+      border-color: #475569;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+    }
+
+    .tech-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tech-card.fiber  .tech-icon { background: rgba(59,130,246,0.15); color: #60a5fa; }
+    .tech-card.fwa    .tech-icon { background: rgba(16,185,129,0.15); color: #34d399; }
+    .tech-icon svg { width: 34px; height: 34px; }
+
+    .tech-label {
+      color: #f1f5f9;
+      font-size: 1.375rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .tech-desc {
+      color: #94a3b8;
+      font-size: 0.875rem;
+      line-height: 1.55;
+    }
+
+    .tech-brands {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .brand-chip {
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: #cbd5e1;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.25rem 0.625rem;
+      border-radius: 999px;
+    }
+
+    .version-note {
+      position: fixed;
+      bottom: 1.25rem;
+      color: #334155;
+      font-size: 0.75rem;
+      font-family: var(--font);
+    }
+  </style>
+  <script src="js/register-sw.js" defer></script>
+</head>
+<body>
+
+  <header class="selector-header">
+    <h1>Sales Hub</h1>
+    <p>Select your network technology to get started</p>
+  </header>
+
+  <div class="tech-grid">
+
+    <button class="tech-card fiber" onclick="selectTech('fiber')">
+      <div class="tech-icon">
+        <!-- Lightning bolt = fiber speed -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+      </div>
+      <div class="tech-label">Fiber</div>
+      <div class="tech-desc">Underground fiber-optic internet — the fastest, most reliable connection available</div>
+      <div class="tech-brands">
+        <span class="brand-chip">Valley Fiber</span>
+      </div>
+    </button>
+
+    <button class="tech-card fwa" onclick="selectTech('fixed-wireless')">
+      <div class="tech-icon">
+        <!-- Wi-Fi signal icon = wireless -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+          <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+          <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+          <line x1="12" y1="20" x2="12.01" y2="20"/>
+        </svg>
+      </div>
+      <div class="tech-label">Fixed Wireless</div>
+      <div class="tech-desc">Reliable wireless internet engineered for rural Manitoba communities</div>
+      <div class="tech-brands">
+        <span class="brand-chip">VISP</span>
+        <span class="brand-chip">High Speed Crow</span>
+        <span class="brand-chip">Waterside Wireless</span>
+      </div>
+    </button>
+
+  </div>
+
+  <div class="version-note" id="version-display"></div>
+
+  <script>
+    function selectTech(tech) {
+      localStorage.setItem('selectedTech', tech);
+      window.location.href = 'app.html';
+    }
+
+    // Show app version (small, bottom of screen)
+    fetch('version.json')
+      .then(r => r.json())
+      .then(v => {
+        document.getElementById('version-display').textContent = 'v' + v.version;
+      })
+      .catch(() => {});
+  </script>
+
+</body>
+</html>

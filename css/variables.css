@@ -1,0 +1,75 @@
+/* ═══════════════════════════════════════════════════════════
+   DESIGN TOKENS
+   These are the single source of truth for all visual values.
+   Brand colors (--primary, --accent, etc.) are overridden at
+   runtime by app.js reading the brand's JSON config file.
+═══════════════════════════════════════════════════════════ */
+
+:root {
+  /* Brand colors — overridden per-brand at runtime */
+  --primary:        #2563eb;
+  --primary-dark:   #1d4ed8;
+  --primary-light:  #dbeafe;
+  --accent:         #f59e0b;
+  --accent-dark:    #d97706;
+  --on-primary:     #ffffff;
+
+  /* Neutral palette */
+  --bg:             #ffffff;
+  --surface:        #f8fafc;
+  --surface-2:      #f1f5f9;
+  --surface-3:      #e2e8f0;
+  --text:           #0f172a;
+  --text-secondary: #475569;
+  --text-muted:     #94a3b8;
+  --border:         #e2e8f0;
+  --border-strong:  #cbd5e1;
+
+  /* Status colors */
+  --green:  #16a34a;
+  --yellow: #d97706;
+  --red:    #dc2626;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius:    12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow:    0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.12), 0 4px 8px rgba(0,0,0,0.06);
+
+  /* Typography */
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial, sans-serif;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+
+  /* Spacing scale */
+  --sp-xs:  0.25rem;   /*  4px */
+  --sp-sm:  0.5rem;    /*  8px */
+  --sp-md:  1rem;      /* 16px */
+  --sp-lg:  1.5rem;    /* 24px */
+  --sp-xl:  2rem;      /* 32px */
+  --sp-2xl: 3rem;      /* 48px */
+
+  /* Layout */
+  --header-h:    60px;
+  --nav-h:       50px;
+  --content-top: calc(var(--header-h) + var(--nav-h));
+  --content-max: 880px;
+  --page-pad:    1.25rem;
+
+  /* Transitions */
+  --t-fast: 120ms ease;
+  --t:      200ms ease;
+  --t-slow: 350ms ease;
+}

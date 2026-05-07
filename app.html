@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#2563eb">
+  <title>Sales Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ── Fixed Header ─────────────────────────────────────── -->
+  <header id="app-header">
+    <button id="back-btn"
+            onclick="window.location.href='index.html'"
+            aria-label="Back to technology selection">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.5"
+           stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 12H5M12 5l-7 7 7 7"/>
+      </svg>
+    </button>
+
+    <div id="brand-identity">
+      <span id="brand-name">Loading…</span>
+    </div>
+
+    <div id="header-right">
+      <span id="tech-badge"></span>
+    </div>
+  </header>
+
+  <!-- ── Navigation Tabs ──────────────────────────────────── -->
+  <nav id="main-nav" role="navigation" aria-label="Main navigation">
+    <div id="nav-track">
+      <!-- Injected by nav.js after content loads -->
+    </div>
+  </nav>
+
+  <!-- ── Page Content ─────────────────────────────────────── -->
+  <main id="content-area" role="main">
+    <div id="page-content">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Loading content…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Update Banner (hidden until update detected) ─────── -->
+  <div id="update-banner" class="update-banner hidden" role="alert" aria-live="polite">
+    <span>New content available</span>
+    <button onclick="applyUpdate()">Update Now</button>
+  </div>
+
+  <!-- Scripts load in order: SW → nav → renderer → app (boots last) -->
+  <script src="js/register-sw.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+{
+  "brand": {
+    "name": "Fixed Wireless",
+    "shortName": "FWA",
+    "technology": "fixed-wireless",
+    "tagline": "Reliable wireless internet for rural communities.",
+    "logo": "assets/logos/fwa.svg",
+    "primaryColor": "#1a7340",
+    "primaryDark": "#145c32",
+    "primaryLight": "#d1f0e0",
+    "accentColor": "#34d399",
+    "textOnPrimary": "#ffffff"
+  },
+
+  "nav": [
+    { "id": "overview",  "label": "Overview",     "icon": "home"    },
+    { "id": "internet",  "label": "Internet",     "icon": "wifi"    },
+    { "id": "tv-phone",  "label": "TV & Phone",   "icon": "tv"      },
+    { "id": "install",   "label": "Installation", "icon": "tool"    },
+    { "id": "compare",   "label": "Compare",      "icon": "compare" },
+    { "id": "faq",       "label": "FAQ",          "icon": "help"    }
+  ],
+
+  "pages": {
+
+    "overview": {
+      "eyebrow": "Fixed Wireless Internet",
+      "headline": "Rural internet that actually works.",
+      "subheadline": "Delivered by VISP, High Speed Crow, and Waterside Wireless — fast, reliable internet built for the communities we live in.",
+      "pillars": [
+        {
+          "icon": "home",
+          "label": "Built for Rural",
+          "description": "Designed specifically for rural Manitoba — not an afterthought from a company that serves cities first."
+        },
+        {
+          "icon": "wifi",
+          "label": "No Satellite Needed",
+          "description": "A small antenna on your roof connects to a nearby tower — faster and lower-latency than satellite."
+        },
+        {
+          "icon": "location",
+          "label": "Local Support",
+          "description": "Our technicians know your roads, your weather, and your community. Real help, nearby."
+        },
+        {
+          "icon": "infinite",
+          "label": "No Data Caps",
+          "description": "Stream, browse, and work without watching a meter. Unlimited data on every plan."
+        }
+      ]
+    },
+
+    "internet": {
+      "eyebrow": "Fixed Wireless Internet",
+      "title": "Choose Your Speed",
+      "subtitle": "All plans include unlimited data and professional installation. Availability depends on tower coverage at your address.",
+      "plans": [
+        {
+          "name": "Basic",
+          "speed": "25 Mbps",
+          "description": "Reliable internet for lighter household use — streaming, browsing, and email for 1–2 people.",
+          "features": [
+            { "label": "25 Mbps Download" },
+            { "label": "Unlimited Data" },
+            { "label": "Wi-Fi Router Included" }
+          ]
+        },
+        {
+          "name": "Standard",
+          "speed": "50 Mbps",
+          "description": "The most popular choice. Handles multiple devices and simultaneous streams comfortably.",
+          "features": [
+            { "label": "50 Mbps Download" },
+            { "label": "Unlimited Data" },
+            { "label": "Wi-Fi Router Included" },
+            {
+              "label": "Priority Support",
+              "detail": "Standard and Plus subscribers get front-of-queue access when reaching our local support team."
+            }
+          ]
+        },
+        {
+          "name": "Plus",
+          "speed": "100 Mbps",
+          "description": "For homes with heavier use — remote workers, multiple streamers, or larger households.",
+          "features": [
+            { "label": "100 Mbps Download" },
+            { "label": "Unlimited Data" },
+            { "label": "Wi-Fi Router Included" },
+            { "label": "Priority Support" }
+          ]
+        }
+      ],
+      "wifiSection": {
+        "title": "Wi-Fi Router Included",
+        "description": "Every plan includes a quality dual-band Wi-Fi router, professionally installed in the best location in your home. No additional charges.",
+        "features": [
+          {
+            "label": "Professional Setup",
+            "detail": "Our technician places and configures your router for the best possible signal throughout your home — not just near the antenna entry point."
+          },
+          {
+            "label": "Dual-Band Wi-Fi",
+            "detail": "Dual-band routers broadcast on both 2.4 GHz (better range) and 5 GHz (faster speeds). Your devices automatically connect to the best band."
+          },
+          { "label": "Local Support Included" }
+        ]
+      }
+    },
+
+    "tv-phone": {
+      "tv": {
+        "title": "TV Service",
+        "subtitle": "Television delivered over your fixed wireless internet connection.",
+        "body": "Enjoy your favourite channels delivered over your fixed wireless connection. Available in select service areas — ask your representative about availability at your address.",
+        "features": [
+          {
+            "label": "Local Channels",
+            "detail": "Stay connected to local Manitoba news, weather, and programming without a satellite dish."
+          },
+          {
+            "label": "No Satellite Dish Required",
+            "detail": "TV is delivered through your existing wireless internet connection — no dish on the roof, no separate installation."
+          }
+        ]
+      },
+      "phone": {
+        "title": "Home Phone",
+        "body": "Keep a reliable home phone line delivered over your fixed wireless connection. Includes unlimited local and long-distance calling across North America.",
+        "features": [
+          {
+            "label": "Unlimited NA Calling",
+            "detail": "Call anywhere in Canada or the United States with no per-minute charges or long-distance fees."
+          },
+          { "label": "Voicemail Included" },
+          { "label": "Call Display" },
+          {
+            "label": "Enhanced 911",
+            "detail": "Your home address is registered with E911 — emergency services receive your location automatically when you call 911."
+          }
+        ]
+      }
+    },
+
+    "install": {
+      "eyebrow": "Getting Connected",
+      "title": "Our Installation Process",
+      "subtitle": "Our technicians handle everything from start to finish — typically completed in a single visit.",
+      "steps": [
+        {
+          "title": "Confirm Coverage at Your Address",
+          "description": "Your sales representative confirms that our tower has line-of-sight coverage to your property before booking. This is a quick check — most addresses are confirmed on the spot."
+        },
+        {
+          "title": "Schedule Your Install",
+          "description": "Choose a date and time window that works for your schedule. Our local team confirms the appointment."
+        },
+        {
+          "title": "Antenna Mounted on Your Home",
+          "description": "A small, weatherproof antenna is mounted on your roof or a pole at the best point for signal. It connects wirelessly to our nearest tower, typically 5–40 km away."
+        },
+        {
+          "title": "Cable Run & Router Setup",
+          "description": "The technician runs a cable from the antenna inside your home and sets up your Wi-Fi router in the ideal location for the best whole-home coverage."
+        },
+        {
+          "title": "Speed Test & You're Live",
+          "description": "We test your connection to confirm speed and stability, then walk you through everything before we leave."
+        }
+      ],
+      "notes": "A clear line of sight to our nearest tower is required for fixed wireless service. Your sales representative confirms this before booking your installation. Most homes qualify — our tower network is designed to cover rural Manitoba broadly."
+    },
+
+    "compare": {
+      "eyebrow": "See the Difference",
+      "title": "How We Compare",
+      "subtitle": "Fixed wireless versus the alternatives — here's what actually matters.",
+      "comparisons": [
+        {
+          "title": "Fixed Wireless vs. Starlink",
+          "subtitle": "Both serve rural areas. Here's how the two technologies actually differ.",
+          "ourName": "Fixed Wireless",
+          "theirName": "Starlink",
+          "rows": [
+            {
+              "feature": "How It Works",
+              "us": "Small antenna on your roof connects to a local tower — signal travels 5–40 km",
+              "them": "Dish on your roof connects to satellites in orbit — signal travels 550+ km to space and back"
+            },
+            {
+              "feature": "Typical Latency",
+              "us": "10–40 ms — suitable for video calls and gaming",
+              "them": "25–60 ms — higher and more variable depending on satellite load"
+            },
+            {
+              "feature": "Equipment Cost",
+              "us": "No equipment purchase required — antenna and router included with professional installation",
+              "them": "Hardware kit ~$759 CAD required; self-install only"
+            },
+            {
+              "feature": "Weather Impact",
+              "us": "Minimal — some signal reduction possible in heavy rain or dense wet snow",
+              "them": "Built-in dish heating helps, but heavy ice storms and blizzards can disrupt or cut service"
+            },
+            {
+              "feature": "Customer Support",
+              "us": "Local technicians who know your area, roads, and tower locations",
+              "them": "Online and app support only — no phone line, no local presence"
+            },
+            {
+              "feature": "Additional Services",
+              "us": "TV and Home Phone available over the same connection",
+              "them": "Internet only"
+            }
+          ]
+        }
+      ]
+    },
+
+    "faq": {
+      "eyebrow": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "categories": [
+        {
+          "label": "Coverage & Availability",
+          "items": [
+            {
+              "question": "How do I know if fixed wireless is available at my address?",
+              "answer": "Your sales representative can confirm availability at your exact address. Coverage depends on line-of-sight access to our nearest tower. Most rural addresses in our service areas qualify — we'll confirm before you commit to anything."
+            },
+            {
+              "question": "What is 'line of sight' and do I need it?",
+              "answer": "Line of sight means a relatively clear path between the antenna on your home and our nearest tower. Dense trees, hills, or large buildings between your home and the tower can reduce or prevent signal. Our technicians assess this during the site confirmation — minor obstructions can often be worked around by adjusting the antenna position."
+            }
+          ]
+        },
+        {
+          "label": "Technical",
+          "items": [
+            {
+              "question": "What is fixed wireless internet?",
+              "answer": "Fixed wireless uses a small antenna mounted on your home to receive a radio signal from a nearby tower — similar in concept to how a cell tower works, but purpose-built for home internet. It's faster and lower-latency than satellite because the signal only travels a few kilometres rather than 550+ km to space and back."
+            },
+            {
+              "question": "How does it compare to fiber?",
+              "answer": "Fiber is generally faster and more consistent because it uses a physical cable direct to your home. Fixed wireless is an excellent alternative where fiber infrastructure isn't yet available — delivering reliable, fast internet to rural areas without waiting years for cables to be laid."
+            },
+            {
+              "question": "Does weather affect fixed wireless?",
+              "answer": "Heavy rain, dense wet snow, and thick fog can cause minor signal reduction — this is called rain fade and it's normal with wireless signals. The impact is usually brief and modest. Our antennas are weatherproof and engineered for Manitoba winters."
+            }
+          ]
+        }
+      ]
+    }
+
+  }
+}
